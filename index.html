@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pour Toi ❤️</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Audio file -->
+    <audio id="bgMusic" src="DADJU - Grand Bain ft. Ninho (Clip Officiel)(MP3_160K).mp3" loop></audio>
+
+    <div class="background-container">
+        <!-- Les cœurs animés -->
+    </div>
+
+    <!-- SCÈNE 1 : L'hommage et sa photo (NOUVEAU) -->
+    <main class="glass-card" id="scene1">
+        <!-- Remplace 'sa_photo.jpg' par le nom de SA plus belle photo -->
+        <div class="profile-pic tilt-box" data-tilt data-tilt-glare data-tilt-max-glare="0.5">
+            <img src="yasmine.jpg" alt="Ma future médecin"
+                onerror="this.src='https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=500&q=80'">
+        </div>
+
+        <h1 class="title">Pour <span class="highlight">Ma Perle d'Aube</span></h1>
+        <p class="message" style="font-size: 1.15rem;">
+            La future meilleure femme médecin au monde. 🩺✨<br><br>
+            Celle qui étudie dur pour soigner les autres, mais qui, par sa simple présence et son sourire, a le don
+            d'apaiser mon cœur.
+        </p>
+        <button id="btnNext1" class="glow-on-hover btn-yes" style="margin-top: 10px;">Voir la suite 🤍</button>
+    </main>
+
+    <!-- SCÈNE 2 : Les mots doux et la question -->
+    <main class="glass-card hidden-scene" id="scene2">
+        <h1 class="title">J'ai un aveu à te faire...</h1>
+        <p class="message">
+            Tu as une personnalité incroyable. Tu es intelligente, douce, drôle, et chaque moment avec toi est un
+            cadeau. Tu me fais vibrer.<br><br>
+            Alors, j'ai une question cruciale à te poser : <br>
+            <b>Est-ce que tu ressens la même chose pour moi ?</b>
+        </p>
+        <div class="buttons-container">
+            <button id="btnYes" class="glow-on-hover btn-yes">OUI ❤️</button>
+            <button id="btnNo" class="btn-no">NON 💔</button>
+        </div>
+    </main>
+
+    <!-- SCÈNE 3 : L'interaction texte -->
+    <main class="glass-card hidden-scene" id="scene3">
+        <h1 class="title">Je le savais ! 😍</h1>
+        <p class="message">
+            Maintenant, écris-moi un petit mot doux (ou dis-moi ce que tu aimes le plus chez moi 🙈) :
+        </p>
+        <div class="chat-container">
+            <textarea id="userMessage" placeholder="Écris ton message ici, je le lirai promis..." rows="4"></textarea>
+            <button id="btnSendText" class="glow-on-hover btn-yes" style="margin-top: 20px; width: 100%;">Envoyer
+                💌</button>
+        </div>
+    </main>
+
+    <!-- SCÈNE 4 : Le changement de décor et la galerie -->
+    <main class="glass-card hidden-scene" id="scene4">
+        <h1 class="title" id="finalTitle">Message bien gardé 💘</h1>
+        <p class="message final-message">
+            Tu es exceptionnelle. Voici quelques uns de mes souvenirs préférés avec toi...
+        </p>
+
+        <!-- Galerie de photos et vidéos -->
+        <div class="media-gallery">
+            <div class="media-item tilt-box" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                <img src="nous.jpg" alt="Notre souvenir"
+                    onerror="this.src='https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=500&q=80'">
+            </div>
+            <div class="media-item tilt-box" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                <video src="video1.mp4" controls playsinline></video>
+            </div>
+            <div class="media-item tilt-box" data-tilt data-tilt-glare data-tilt-max-glare="0.8">
+                <video src="video2.mp4" controls playsinline></video>
+            </div>
+        </div>
+    </main>
+
+    <!-- Librairies externes pour les confettis et l'effet 3D -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
